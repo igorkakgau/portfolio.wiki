@@ -1,1 +1,1 @@
-https://igorkakgau.github.io/portfolio/portfolio/index.html
+https://igorkakgau.github.io/portfolio/portfolio/iindex.html
